@@ -61,7 +61,9 @@ If any question, please email to messi.qp711@gmail.com.
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.24963/ijcai.2021/379).
+The paper appeared in the IJCAI 2021 proceedings. Google Scholar exports the arXiv preprint.
+
+[Published paper](https://doi.org/10.24963/ijcai.2021/379) · [Google Scholar](https://scholar.google.com/scholar?q=%22Smart+Contract+Vulnerability+Detection%3A+From+Pure+Neural+Network+to+Interpretable+Graph+Feature+and+Expert+Pattern+Fusion%22)
 
 ```bibtex
 @inproceedings{liu2021smart,
@@ -73,3 +75,17 @@ If you use this work, please cite the [paper](https://doi.org/10.24963/ijcai.202
   doi = {10.24963/ijcai.2021/379}
 }
 ```
+
+<details>
+<summary>Google Scholar BibTeX for the arXiv preprint</summary>
+
+```bibtex
+@article{liu2021smart,
+  title={Smart contract vulnerability detection: from pure neural network to interpretable graph feature and expert pattern fusion},
+  author={Liu, Zhenguang and Qian, Peng and Wang, Xiang and Zhu, Lei and He, Qinming and Ji, Shouling},
+  journal={arXiv preprint arXiv:2106.09282},
+  year={2021}
+}
+```
+
+</details>
