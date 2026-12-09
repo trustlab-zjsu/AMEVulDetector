@@ -10,19 +10,6 @@ The overall architecture of our proposed method is illustrated in the Figure, wh
 and (c) an attentive multi-encoder network that combines expert patterns and the graph feature for vulnerability detection and outputs explainable weights.
 
 
-## Citation
-Please use this citation in your paper if you refer to our [paper](https://www.ijcai.org/Proceedings/2020/0454.pdf) or code.
-```
-@inproceedings{liu2021smart,
-  title={Smart Contract Vulnerability Detection: From Pure Neural Network to Interpretable Graph Feature and Expert Pattern Fusion},
-  author={Liu, Zhenguang and Qian, Peng and Wang, Xiang and Zhu, Lei and He, Qinming and Ji, Shouling},
-   booktitle={IJCAI},
-  pages={2751--2759},
-  year={2021}
-}
-``` 
-
-
 ## Required Packages
 * **python** 3 or above
 * **TensorFlow** 2.0 or above
@@ -72,4 +59,17 @@ If any question, please email to messi.qp711@gmail.com.
 1. Zhuang, Yuan and Liu, Zhenguang and Qian, Peng, et al. Smart Contract Vulnerability Detection using Graph Neural Network. IJCAI, 2020. [GNNSCVulDetector](https://github.com/Messi-Q/GNNSCVulDetector)
 2. Qian P, Liu Z, He Q, et al. Towards automated reentrancy detection for smart contracts based on sequential models. 2020. [ReChecker](https://github.com/Messi-Q/ReChecker)
 
+## Citation
 
+If you use this work, please cite the [paper](https://doi.org/10.24963/ijcai.2021/379).
+
+```bibtex
+@inproceedings{liu2021smart,
+  title = {Smart Contract Vulnerability Detection: From Pure Neural Network to Interpretable Graph Feature and Expert Pattern Fusion},
+  author = {Liu, Zhenguang and Qian, Peng and Wang, Xiang and Zhu, Lei and He, Qinming and Ji, Shouling},
+  booktitle = {Proceedings of the Thirtieth International Joint Conference on Artificial Intelligence (IJCAI-21)},
+  year = {2021},
+  pages = {2751--2759},
+  doi = {10.24963/ijcai.2021/379}
+}
+```
